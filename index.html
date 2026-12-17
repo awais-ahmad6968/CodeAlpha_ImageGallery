@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="full-Image">
+      <img src="./Assets/Dog1.jpg" />
+      <span class="cross-icon">X</span>
+    </div>
+
+    <div class="main">
+      <header>
+        <h1>Image Gallery</h1>
+        <nav>
+          <ul>
+            <li id="first">All</li>
+            <li>Cats</li>
+            <li>Dogs</li>
+            <li>Horses</li>
+          </ul>
+        </nav>
+      </header>
+      <main>
+        <form>
+          <div class="chooseFile">
+            <label for="imageFile" id="Upload-label">Upload Image</label>
+            <input type="file" id="imageFile" />
+          </div>
+          <div class="chooseCategory">
+            <label for="category" id="category-label">Select a Category</label>
+            <select id="category">
+              <option value="" selected>Choose a Category</option>
+              <option value="Cats">Cat</option>
+              <option value="Dogs">Dog</option>
+              <option value="Horses">Horse</option>
+            </select>
+          </div>
+          <button type="submit" id="add-image-btn">Add Image</button>
+        </form>
+        <div class="gallery"></div>
+      </main>
+    </div>
+  </body>
+</html>
